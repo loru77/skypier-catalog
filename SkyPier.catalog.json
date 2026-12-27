@@ -1,8 +1,22 @@
 {
   "schema": 1,
-  "revision": 1,
+  "revision": 3,
   "feed": "https://raw.githubusercontent.com/loru77/skypier-catalog/main/SkyPier.catalog.json",
   "games": [
+    {
+      "id": "laron-upgrade-010",
+      "title": "Обновление Laron Games",
+      "provider": "zip",
+      "players": 1,
+      "summary": "Для Windows 0.9. Установи и запусти",
+      "url": "https://github.com/loru77/laron-games/releases/download/v0.10/LaronGames-Update-0.10.zip",
+      "sha256": "73EC86422DF3DC26920AA7A28EB91CE09D2869B476213C5BAF1DE136E7CF3B32",
+      "size": 51674567,
+      "disk": 51819520,
+      "version": "0.10",
+      "network": "standalone",
+      "manifest": "ACB45FCFA9D78DCA2961CD02B3615D005DAA4ACE63C68F712D43C9A7CF972ACE"
+    },
     {
       "id": "bird-game-3",
       "title": "Bird Game 3",
