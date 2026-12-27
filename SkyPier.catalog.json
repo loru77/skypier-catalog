@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 4,
+  "revision": 5,
   "feed": "https://raw.githubusercontent.com/loru77/skypier-catalog/main/SkyPier.catalog.json",
   "games": [
     {
@@ -24,6 +24,20 @@
       "url": "https://github.com/loru77/bird-game-3/releases/latest/download/BirdGame3.channel",
       "summary": "Воздушная MOBA  •  5 на 5",
       "players": 10
+    },
+    {
+      "id": "polar-rush",
+      "title": "Polar Rush",
+      "provider": "zip",
+      "url": "https://github.com/loru77/polar-rush/releases/download/v1.2/PolarRush-1.2-Win64.zip",
+      "summary": "Футбол от третьего лица  •  5 на 5  •  Steam",
+      "players": 10,
+      "version": "1.2",
+      "network": "standalone",
+      "size": 251843108,
+      "disk": 396859347,
+      "sha256": "E7192ED52445BDF6B265D6DEE0FC0065B22F2C3D56F403FE315829523BC5633B",
+      "manifest": "A5B0B5A30F85FCEFB3F1DC332ED7A4BAE60F10E38D0F08E3BF3FCA19052D3D61"
     }
   ]
 }
