@@ -1,0 +1,15 @@
+{
+  "schema": 1,
+  "revision": 1,
+  "feed": "https://raw.githubusercontent.com/loru77/skypier-catalog/main/SkyPier.catalog.json",
+  "games": [
+    {
+      "id": "bird-game-3",
+      "title": "Bird Game 3",
+      "provider": "bird",
+      "url": "https://github.com/loru77/bird-game-3/releases/latest/download/BirdGame3.channel",
+      "summary": "Воздушная MOBA  •  5 на 5",
+      "players": 10
+    }
+  ]
+}
