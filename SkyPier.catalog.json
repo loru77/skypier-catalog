@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 6,
+  "revision": 7,
   "feed": "https://raw.githubusercontent.com/loru77/skypier-catalog/main/SkyPier.catalog.json",
   "games": [
     {
@@ -38,6 +38,20 @@
       "disk": 396861240,
       "sha256": "B10EAA144C8DC063AA2F4E9DC1B0B12DFCB736AD8ECA31412C730E715CB2F04B",
       "manifest": "A65747872A9FDFA5FFE5953FAEE6C6F4BD68E2656BE0FA7691764CAA90DE96B0"
+    },
+    {
+      "id": "rat-race",
+      "title": "RAT NICK 3",
+      "provider": "zip",
+      "players": 1,
+      "summary": "Гонки на книгах • Участие через чат Twitch",
+      "url": "https://github.com/loru77/skypier-catalog/releases/download/rat-nick-3-v7.1.0/RAT-NICK-3-7.1.0-Windows.zip",
+      "sha256": "DEB6462C191245D5F8742EEA74A0FE3B6D6C004F5421AEB51003F02802829D41",
+      "size": 1744681,
+      "disk": 3087559,
+      "version": "7.1.0",
+      "network": "standalone",
+      "manifest": "B43424C7543FACF557BD80C4B8551A7C33E5C5F47CE2D5F2375EDA40BBCDC572"
     }
   ]
 }
