@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 10,
+  "revision": 11,
   "feed": "https://raw.githubusercontent.com/loru77/skypier-catalog/main/SkyPier.catalog.json",
   "games": [
     {
@@ -57,15 +57,15 @@
       "id": "kaldun-3",
       "title": "KALDUN 3",
       "provider": "zip",
-      "url": "https://github.com/loru77/skypier-catalog/releases/download/kaldun-3-v1.2.0/Kaldun3-1.2.0-Win64.zip",
+      "url": "https://github.com/loru77/skypier-catalog/releases/download/kaldun-3-v1.2.1/Kaldun3-1.2.1-Win64.zip",
       "summary": "Дуэли магов  •  Битва 4 на 4",
       "players": 8,
-      "version": "1.2.0",
+      "version": "1.2.1",
       "network": "skypier",
-      "size": 260120627,
-      "disk": 405557922,
-      "sha256": "201DBE306AE0BE732CFA92408D7A5B2D3AC9B39AA20C09359A38CA3C5D58D4C4",
-      "manifest": "AA369DFFDF6D85093A91D023E6814E70089DEA58B6DCA9FBB949DAAEA6FED036"
+      "size": 260124998,
+      "disk": 405560189,
+      "sha256": "7FDBD9131D5F504758E33D4F2A228D0A842F1FA151507D9BF9FF358E03874C64",
+      "manifest": "D2A5B15339D9A3C22893CF085DB308A600319C20B211F577A01CE41A57EB3C11"
     }
   ]
 }
