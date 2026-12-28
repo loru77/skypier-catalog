@@ -2,6 +2,11 @@ name: RAT NICK 3 · macOS
 on:
   workflow_dispatch:
     inputs:
+      published:
+        type: boolean
+        description: Test the exact public DMG instead of building another copy
+        default: true
+        required: true
       host:
         type: choice
         description: Test machine
@@ -22,9 +27,12 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
-      - name: Build universal application and test an installed race
+      - name: Verify the universal application and test an installed race
+        env:
+          CHECK_PUBLISHED: ${{ inputs.published }}
         run: bash .github/mac/package.sh
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9
+        if: inputs.published == false
         with:
           name: rat-nick-3
           path: Release/RAT-NICK-3-7.1.1-macOS.dmg*
