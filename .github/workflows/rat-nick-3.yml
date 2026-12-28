@@ -10,13 +10,15 @@ on:
       host:
         type: choice
         description: Test machine
-        default: macos-15
+        default: macos-26-intel
         required: true
         options:
           - macos-15
           - macos-15-intel
           - macos-26
           - macos-26-intel
+          - xcode-27
+          - macos-latest
 permissions:
   contents: read
 jobs:
