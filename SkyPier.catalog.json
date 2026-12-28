@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 14,
+  "revision": 15,
   "feed": "https://raw.githubusercontent.com/loru77/skypier-catalog/main/SkyPier.catalog.json",
   "games": [
     {
@@ -31,13 +31,13 @@
       "provider": "zip",
       "players": 10,
       "summary": "Футбол от третьего лица • 3×3 и 5×5 • Steam • Twitch",
-      "url": "https://github.com/loru77/football-3/releases/download/v2.3.0/Football3-2.3.0-Win64.zip",
-      "sha256": "C5A34E56D6E8EA051532787F39764A673D9FEA2D5413EF04E8249201FF70ED23",
-      "size": 252069603,
-      "disk": 397275059,
-      "version": "2.3.0",
+      "url": "https://github.com/loru77/football-3/releases/download/v2.4.0/Football3-2.4.0-Win64.zip",
+      "sha256": "E5C4D3BF3A44E8D2ADF63017AE8AB2C7F92241179A22C37F498B94E0E54DDCB5",
+      "size": 252084567,
+      "disk": 397306440,
+      "version": "2.4.0",
       "network": "standalone",
-      "manifest": "2814D0996C17E8000099898AD6C45EE74678F04C6A3F887C5FCDD9B0757C7F5A"
+      "manifest": "9D492DF0D614AB44810173263A19476052968EC7B25AE314A64527C7C5D0F555"
     },
     {
       "id": "rat-race",
