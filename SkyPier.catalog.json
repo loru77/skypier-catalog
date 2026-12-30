@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "revision": 19,
+  "revision": 20,
   "feed": "https://raw.githubusercontent.com/loru77/skypier-catalog/main/SkyPier.catalog.json",
   "games": [
     {
@@ -31,13 +31,13 @@
       "provider": "zip",
       "players": 10,
       "summary": "Футбол от третьего лица • 3×3 и 5×5 • Steam • Twitch",
-      "url": "https://github.com/loru77/football-3/releases/download/v2.6.1/Football3-2.6.1-Win64.zip",
-      "sha256": "581DF511F745F2C9C54BFABF79C28A070FCF197D682BE57EE46DDF490FB33C0B",
-      "size": 252154844,
-      "disk": 397436702,
-      "version": "2.6.1",
+      "url": "https://github.com/loru77/football-3/releases/download/v2.8.0/Football3-2.8.0-Win64.zip",
+      "sha256": "4B39246F9063A69538383E94BE11E368620F632BD44FE798781041AA15DD1DD3",
+      "size": 252276815,
+      "disk": 397636024,
+      "version": "2.8.0",
       "network": "standalone",
-      "manifest": "499996EE15384DABD13741AEB20FB357EE346400BCD9E9E74ED33AF43C3901F8"
+      "manifest": "5CD8611F55E6504414DE1881000B4E36963E957BEC1661AAC6795843A708EAF0"
     },
     {
       "id": "rat-race",
@@ -45,27 +45,27 @@
       "provider": "zip",
       "players": 32,
       "summary": "Гонки на книгах • Лобби по коду • Twitch",
-      "url": "https://github.com/loru77/skypier-catalog/releases/download/rat-nick-3-v7.2.0/RAT-NICK-3-7.2.0-Windows.zip",
-      "sha256": "0CE3DBDA24742D71FE91880959728AE74A28F16CE6545F874B8988EA76E2A15B",
-      "size": 40794313,
-      "disk": 94951922,
-      "version": "7.2.0",
+      "url": "https://github.com/loru77/skypier-catalog/releases/download/rat-nick-3-v8.2.0/RAT-NICK-3-8.2.0-Windows.zip",
+      "sha256": "48CF8FE702CD389CD2EC4C913D45205E6EED2869854EE5D1524C68C08267E41B",
+      "size": 40913687,
+      "disk": 95234506,
+      "version": "8.2.0",
       "network": "standalone",
-      "manifest": "C61329A58B6E13941D5DEA84E80772E13A1FFB83D1DAF1C9407AD54D7D25A161"
+      "manifest": "D345DF6827FEA72A68AB7F6FE1FCB55C819F90E59318750DE8495127ADEC4A43"
     },
     {
       "id": "kaldun-3",
       "title": "KALDUN 3",
       "provider": "zip",
-      "url": "https://github.com/loru77/skypier-catalog/releases/download/kaldun-3-v1.3.1/Kaldun3-1.3.1-Win64.zip",
-      "summary": "Лобби по коду  •  Дуэли и 4 на 4",
       "players": 8,
-      "version": "1.3.1",
+      "summary": "Лобби по коду  •  Дуэли и 4 на 4",
+      "url": "https://github.com/loru77/skypier-catalog/releases/download/kaldun-3-v1.4.0/Kaldun3-1.4.0-Win64.zip",
+      "sha256": "D1034572A129975456DCDEEC3C8F724436000B33FD4FA828C50192777276896A",
+      "size": 265581230,
+      "disk": 411333492,
+      "version": "1.4.0",
       "network": "skypier",
-      "size": 260307043,
-      "disk": 405927521,
-      "sha256": "95C77101E35161A45CC2EA7C3CE19DBD64E9534C7A439502A2A35C73DC9ABDFC",
-      "manifest": "4B080193223D4CE2E30D8D95392B3375ED9657140F27CCFCC78AB5C6201B9FE1"
+      "manifest": "9A9C39BC01D60133E0001EA278540E7059DFCD86028DA1CAECF18A16E352B842"
     }
   ]
 }
